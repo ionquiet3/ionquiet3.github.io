@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wow窝窝炮社区_同城游戏爱好者交流_窝窝炮活动与攻略</title>
+<meta name="description" content="wow窝窝炮社区是面向同城游戏爱好者的交流平台，wow窝窝炮社区提供活动资讯、玩法攻略、玩家故事与线下聚会信息，欢迎加入窝窝炮社区一起分享快乐。">
+<meta name="keywords" content="wow窝窝炮社区,同城游戏爱好者,窝窝炮活动,窝窝炮攻略,玩家交流">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.wowwowpao.example.com/">
+<style>
+:root{
+  --brand:#3a5bd9;
+  --brand-deep:#243a91;
+  --brand-soft:#eef1fd;
+  --accent:#f2862f;
+  --accent-soft:#fff3e8;
+  --ink:#1d2333;
+  --ink-2:#4a5266;
+  --ink-3:#76809a;
+  --line:#e2e6f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(36,58,145,.08);
+  --shadow-hover:0 18px 44px rgba(36,58,145,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.3rem .75rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);flex:0 0 auto}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6d8bf0 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(242,134,47,.18),transparent 65%),
+    radial-gradient(760px 420px at 8% 8%,rgba(58,91,217,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f4f6fd);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero h1{margin-bottom:.5rem}
+.hero .lede{font-size:1.06rem;color:var(--ink-2);max-width:52ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.4rem;padding:0;list-style:none}
+.tag-row li{font-size:.82rem;color:var(--brand-deep);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:12px;padding:.72rem 1.35rem;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(58,91,217,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-6px;bottom:-16px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-2);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.15rem}
+
+/* 数据条 */
+.stats{border-bottom:1px solid var(--line);background:#fff}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center;
+}
+.stats-grid b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand-deep)}
+.stats-grid span{font-size:.85rem;color:var(--ink-3)}
+
+/* 卡片通用 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d3f2}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{margin-bottom:.4rem;font-size:1.08rem}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin-bottom:.7rem}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:var(--ink-3)}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.15rem .6rem;font-size:.76rem;font-weight:600}
+.pill-accent{background:var(--accent-soft);color:#b3590e}
+
+/* 攻略区筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-empty{color:var(--ink-3);font-size:.92rem;padding:.6rem 0;display:none}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--brand-soft);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.94rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1.05rem}
+.timeline p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* 人物 / 故事 */
+.story{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.story blockquote{
+  margin:0 0 1rem;padding:.9rem 1.1rem;background:#fff;border-left:4px solid var(--accent);
+  border-radius:0 12px 12px 0;color:var(--ink-2);font-size:.95rem;box-shadow:var(--shadow);
+}
+
+/* 活动表格 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-size:.85rem;letter-spacing:.04em}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:none}
+.status{font-weight:700;color:var(--accent)}
+.status-open{color:#1f8a5b}
+
+/* 互动条 */
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.4rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .16s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.mini.is-on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.mini .num{font-variant-numeric:tabular-nums}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  box-shadow:var(--shadow);
+}
+details[open]{border-color:#c9d3f2}
+summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:600;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700}
+details[open] summary::after{content:"−"}
+details .faq-body{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* 订阅 / 搜索 */
+.search-box{position:relative;margin-bottom:1.2rem}
+.search-box input{
+  width:100%;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.96rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(58,91,217,.16)}
+.search-hint{font-size:.83rem;color:var(--ink-3);margin-top:.5rem;min-height:1.3em}
+
+/* CTA 带 */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#5b79e6);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 50px rgba(36,58,145,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:rgba(255,255,255,.85);margin-bottom:0}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff}
+
+/* 页脚 */
+footer{background:#151a29;color:#c3c9da;padding:clamp(2rem,5vw,3rem) 0 1.6rem;margin-top:0}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid p{font-size:.9rem;color:#a6adc2;margin-bottom:.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.45rem}
+footer a{color:#c3c9da}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8c93a8;
+}
+.foot-brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(58,91,217,.4);
+  display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .22s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#151a29;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,44,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal.open{display:flex}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;animation:pop .2s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal-card h3{margin-bottom:.5rem}
+.modal-card p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.7rem;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* 动效偏好 */
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-media img{aspect-ratio:16/9}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:.2rem;padding:.7rem 4vw 1rem;
+    box-shadow:0 18px 30px rgba(36,58,145,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;font-size:.98rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:1rem;display:inline-block}
+  .foot-grid{grid-template-columns:1fr}
+  .section{padding:2.2rem 0}
+  h1{font-size:1.55rem}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr 1fr;gap:.9rem}
+  .btn{width:100%}
+  .cta-row{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">窝</span>
+        <span>wow窝窝炮社区</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">社区介绍</a></li>
+        <li><a href="#guide">玩法攻略</a></li>
+        <li><a href="#events">近期活动</a></li>
+        <li><a href="#stories">玩家故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">同城玩家 · 快乐交流</span>
+        <h1>wow窝窝炮社区</h1>
+        <p class="lede">wow窝窝炮社区是一个为同城游戏爱好者准备的交流空间。这里有真实的玩法经验、轻松的活动聚会和愿意分享的朋友。无论你是初次接触窝窝炮的新人，还是已经摸索出一套心得的常客，都能在窝窝炮社区找到属于自己的位置。</p>
+        <ul class="tag-row">
+          <li>同城组局</li>
+          <li>玩法解析</li>
+          <li>新手友好</li>
+          <li>线下交流</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#join">加入窝窝炮社区</a>
+          <a class="btn btn-ghost" href="#guide">先看攻略</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="wow窝窝炮社区玩家在明亮的活动空间里围坐交流游戏心得" width="900" height="675" loading="eager">
+        <div class="hero-badge">
+          <strong>12,600+</strong>
+          位窝窝炮社区成员在这里交流
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="社区数据概览">
+    <div class="wrap stats-grid">
+      <div><b>12,600+</b><span>社区注册成员</span></div>
+      <div><b>380 场</b><span>累计同城活动</span></div>
+      <div><b>1,240 篇</b><span>玩家攻略与笔记</span></div>
+      <div><b>4.8 / 5</b><span>成员满意度反馈</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>一个认真做交流的窝窝炮社区</h2>
+        <p>wow窝窝炮社区从几位同城玩家的周末聚会开始，慢慢长成了一个有固定节奏、有真实温度的交流空间。我们相信，好的游戏体验不只来自规则本身，更来自一起玩的人。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="窝窝炮社区成员围坐一起讨论玩法与规则的场景" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>真实经验的分享</h3>
+            <p>社区里的攻略来自成员自己踩过的坑。我们不做夸张的承诺，只把有效的方法、失误的教训和现场感受写清楚，让后来的人少走弯路。</p>
+            <div class="meta"><span class="pill">玩法笔记</span><span>每月更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="同城玩家在窝窝炮社区线下聚会上互相交流与协作" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>轻松友好的氛围</h3>
+            <p>新人提问不会被冷落，老成员也不摆资历。窝窝炮社区设有明确的行为约定，让每一次发言都能被认真对待，每一次组局都能安心参加。</p>
+            <div class="meta"><span class="pill">社区守则</span><span>全员遵守</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="窝窝炮社区周末活动现场的桌面布置与记录笔记" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <h3>有节奏的线下活动</h3>
+            <p>每周固定的小型组局、每月一次的主题活动、每季度一场的跨区交流，构成了窝窝炮社区的日常节奏，也让同城玩家有了稳定的见面机会。</p>
+            <div class="meta"><span class="pill">同城组局</span><span>每周开放</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩法攻略</span>
+        <h2>窝窝炮攻略：从入门到熟练的三条路线</h2>
+        <p>不同阶段的玩家关注点并不一样。下面这些内容由窝窝炮社区的资深成员整理，按难度分组，你可以按自己的节奏挑选阅读。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="攻略标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部攻略</button>
+        <button class="chip" data-filter="new" aria-pressed="false">新手入门</button>
+        <button class="chip" data-filter="skill" aria-pressed="false">进阶技巧</button>
+        <button class="chip" data-filter="team" aria-pressed="false">组队协作</button>
+        <button class="chip" data-filter="safety" aria-pressed="false">安全与礼仪</button>
+      </div>
+
+      <div class="grid-3" id="guideGrid">
+        <article class="card" data-tag="new">
+          <div class="card-body">
+            <span class="pill">新手入门</span>
+            <h3 style="margin-top:.6rem">第一次参加窝窝炮活动要准备什么</h3>
+            <p>提前十分钟到场、带上水杯和一点耐心，就足够了。社区会安排引导成员带你熟悉流程，不用担心中途跟不上节奏。</p>
+            <div class="actions">
+              <button class="mini like" data-count="128" aria-pressed="false">👍 有用 <span class="num">128</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="new">
+          <div class="card-body">
+            <span class="pill">新手入门</span>
+            <h3 style="margin-top:.6rem">读懂窝窝炮的基本节奏</h3>
+            <p>窝窝炮的乐趣在于节奏变化。先观察两轮，记住每个阶段的衔接点，再开始主动参与，往往比一上来就抢节奏更容易上手。</p>
+            <div class="actions">
+              <button class="mini like" data-count="96" aria-pressed="false">👍 有用 <span class="num">96</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="skill">
+          <div class="card-body">
+            <span class="pill-accent pill">进阶技巧</span>
+            <h3 style="margin-top:.6rem">三个容易被忽略的判断细节</h3>
+            <p>很多失误并非操作问题，而是判断时机偏早或偏晚。社区成员整理了三处高频细节，配合练习记录，能明显减少无谓的消耗。</p>
+            <div class="actions">
+              <button class="mini like" data-count="214" aria-pressed="false">👍 有用 <span class="num">214</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="team">
+          <div class="card-body">
+            <span class="pill">组队协作</span>
+            <h3 style="margin-top:.6rem">组队时如何快速建立默契</h3>
+            <p>开场先约定两三条简单暗号，比复杂的战术讨论更有效。窝窝炮社区的同城组局会在正式开始前留出几分钟磨合时间。</p>
+            <div class="actions">
+              <button class="mini like" data-count="176" aria-pressed="false">👍 有用 <span class="num">176</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="team">
+          <div class="card-body">
+            <span class="pill">组队协作</span>
+            <h3 style="margin-top:.6rem">遇到节奏不合的队友怎么办</h3>
+            <p>先沟通，再调整，最后才是换组。多数分歧来自信息不对称，把想法说清楚，往往就能找到双方都能接受的方案。</p>
+            <div class="actions">
+              <button class="mini like" data-count="143" aria-pressed="false">👍 有用 <span class="num">143</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="safety">
+          <div class="card-body">
+            <span class="pill-accent pill">安全与礼仪</span>
+            <h3 style="margin-top:.6rem">社区活动的行为约定</h3>
+            <p>尊重他人时间、不强行劝参与、不在活动中推销，是窝窝炮社区最基本的三条约定。违反约定的成员会被移出当次活动名单。</p>
+            <div class="actions">
+              <button class="mini like" data-count="88" aria-pressed="false">👍 有用 <span class="num">88</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前分类暂时没有内容，试试其他标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">近期活动</span>
+        <h2>窝窝炮活动安排与现场回顾</h2>
+        <p>活动信息由窝窝炮社区活动组统一发布，报名会在活动开始前三天截止。以下是接下来一段时间的公开安排与已经结束的活动回顾。</p>
+      </div>
+
+      <div class="table-wrap" style="margin-bottom:2rem">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">窝窝炮社区近期活动时间表</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">活动名称</th><th scope="col">地点</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2026-12-06</td><td>周末新手体验局</td><td>城东活动空间</td><td class="status status-open">报名中</td></tr>
+            <tr><td>2026-12-13</td><td>窝窝炮进阶技巧工作坊</td><td>城南共享客厅</td><td class="status status-open">报名中</td></tr>
+            <tr><td>2026-12-20</td><td>冬季主题交流夜</td><td>中心街区会场</td><td class="status">即将开放</td></tr>
+            <tr><td>2026-11-22</td><td>跨区玩家友谊交流</td><td>城北合作场地</td><td>已结束</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <h3>跨区玩家友谊交流顺利结束</h3>
+          <p>来自四个城区的六十余位成员参加了本场交流，现场分为体验区与讨论区，新老玩家混编组队。活动结束后共收到四十二条反馈，其中提到最多的是"节奏舒服""愿意再来"。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-08">2026年11月08日</time>
+          <h3>进阶技巧工作坊第二期完成</h3>
+          <p>本期工作坊围绕判断时机展开，主讲成员用现场演示加复盘的方式讲清了三处高频细节，并配套发布了练习记录表，方便参与者回去自行对照。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-25">2026年10月25日</time>
+          <h3>秋季社区开放日</h3>
+          <p>开放日当天共有九个小组参与，活动组首次尝试了"老带新"的配对方式，新成员的完整体验率明显提升，后续活动将继续沿用这一安排。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="stories" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">玩家故事</span>
+        <h2>在窝窝炮社区遇见的人</h2>
+        <p>社区的温度来自具体的成员。下面这些故事都来自真实的分享，经本人同意后整理发布。</p>
+      </div>
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="窝窝炮社区成员在活动结束后一起收拾场地并交流感受" width="800" height="640" loading="lazy">
+        <div>
+          <blockquote>“第一次来时我连规则都没弄明白，是一位引导成员陪我从头走了一遍。现在我也会在周末留下来帮新人熟悉流程。”</blockquote>
+          <h3>从旁观者到引导成员</h3>
+          <p>林启加入窝窝炮社区已经两年多。最初他只是想找个周末能出门走走的理由，没想到会留下来成为引导成员。他说，社区里最打动他的不是活动规模，而是有人愿意花时间把话说清楚。</p>
+          <p>如今他负责每月的入门场，把自己当年被帮助的体验延续下去。他整理的一份《新人第一次来要注意什么》已经更新到第九版，是社区里被收藏最多的一份笔记之一。</p>
+          <div class="actions">
+            <button class="mini like" data-count="302" aria-pressed="false">👍 有共鸣 <span class="num">302</span></button>
+            <button class="mini copy" data-copy="https://www.wowwowpao.example.com/#stories">🔗 复制链接</button>
+            <button class="mini share">📤 分享</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:2.2rem">
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">社区观察</span>
+            <h3 style="margin-top:.6rem">为什么同城交流比线上更有效</h3>
+            <p>面对面时，语气、停顿和表情都会传达信息，误解更容易被及时化解。窝窝炮社区的同城活动坚持小规模、高频次，正是为了让交流保持这种质感。很多线上讨论里说不清的问题，在现场示范一次就明白了。</p>
+            <div class="actions">
+              <button class="mini like" data-count="167" aria-pressed="false">👍 有用 <span class="num">167</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">社区观察</span>
+            <h3 style="margin-top:.6rem">新手最常问的五个问题</h3>
+            <p>根据社区引导成员的统计，新成员最关心的是时间安排、是否需要自带物品、水平差距会不会影响体验、活动结束后能否继续交流，以及如何退出活动名单。这些问题在报名页和新人笔记里都有明确说明。</p>
+            <div class="actions">
+              <button class="mini like" data-count="121" aria-pressed="false">👍 有用 <span class="num">121</span></button>
+              <button class="mini save" aria-pressed="false">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于窝窝炮社区的解答</h2>
+        <p>我们把成员问得最多的问题整理在这里。如果还有疑问，可以通过页面底部的联系方式找到我们。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>加入窝窝炮社区需要付费吗？</summary>
+          <div class="faq-body">社区本身不收取任何会员费用。部分线下活动可能涉及场地分摊，费用会在报名页明确列出，且始终保持低成本原则，不参与活动的成员无需承担任何费用。</div>
+        </details>
+        <details>
+          <summary>完全没有经验可以参加吗？</summary>
+          <div class="faq-body">可以。每月的入门场就是为第一次接触的成员准备的，现场会有引导成员带你熟悉流程。你只需要准时到场，其余的交给我们。</div>
+        </details>
+        <details>
+          <summary>活动一般多少人参加？</summary>
+          <div class="faq-body">常规周末组局控制在十六人以内，主题活动视场地情况在三十至六十人之间。我们坚持小规模的原因，是希望每个人都能被照顾到。</div>
+        </details>
+        <details>
+          <summary>如果我临时有事无法参加怎么办？</summary>
+          <div class="faq-body">请在活动开始前至少一天在报名页面取消，以便把名额留给候补成员。连续两次无故缺席的成员会被暂时限制报名，这是为了保证名额的有效使用。</div>
+        </details>
+        <details>
+          <summary>社区对发言内容有什么要求？</summary>
+          <div class="faq-body">我们要求发言围绕交流本身展开，不发布广告、不进行人身攻击、不传播未经核实的信息。具体条款见社区守则，违规内容会被移除并记录。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入窝窝炮社区，从一个周末开始</h2>
+          <p>留下你的关注方向，我们会把最近一场适合你的活动信息发给你。不会频繁打扰，也不会把你的信息用于其他用途。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <a class="btn btn-ghost" href="#events">查看近期活动</a>
+          <button class="btn btn-primary" id="openJoin" type="button" style="background:#fff;color:var(--brand-deep)">获取加入指引</button>
+        </div>
+      </div>
+
+      <div style="margin-top:2.2rem">
+        <h3>在社区里搜索内容</h3>
+        <div class="search-box">
+          <label for="siteSearch" style="display:block;font-size:.88rem;color:var(--ink-2);margin-bottom:.4rem">输入关键词，快速定位攻略与活动</label>
+          <input id="siteSearch" type="search" placeholder="例如：新手、组队、活动、礼仪" autocomplete="off">
+        </div>
+        <p class="search-hint" id="searchHint" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="logo-mark" aria-hidden="true">窝</span>wow窝窝炮社区</div>
+        <p>wow窝窝炮社区致力于为同城游戏爱好者提供一个真实、友好、有节奏的交流空间，让每一次相聚都有收获。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">社区介绍</a></li>
+          <li><a href="#guide">玩法攻略</a></li>
+          <li><a href="#events">近期活动</a></li>
+          <li><a href="#stories">玩家故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">加入指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#events">活动报名</a></li>
+          <li><a href="#guide">攻略投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@wowwowpao.example.com</li>
+          <li>活动组：周一至周五 10:00–18:00</li>
+          <li>线下地址：中心街区合作活动空间</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 wow窝窝炮社区 保留所有权利</span>
+      <span>内容由社区成员共同维护，部分活动信息以报名页为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeJoin" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="joinTitle">加入窝窝炮社区的三个步骤</h3>
+    <p>第一步：阅读社区守则，了解发言与活动的基本约定。</p>
+    <p>第二步：在活动页选择一场适合自己阶段的组局，填写报名信息。</p>
+    <p>第三步：按时到场，现场引导成员会带你完成剩余流程。</p>
+    <div class="actions">
+      <button class="mini copy" data-copy="https://www.wowwowpao.example.com/#join">🔗 复制加入链接</button>
+      <button class="mini" id="reportBtn" type="button">⚠️ 反馈问题</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeReport" type="button" aria-label="关闭反馈弹窗">✕</button>
+    <h3 id="reportTitle">反馈已记录</h3>
+    <p>感谢你的反馈。窝窝炮社区运营组会在两个工作日内查看并回复，若涉及活动安排会同步给活动组。</p>
+    <button class="btn btn-primary" id="reportOk" type="button" style="margin-top:.4rem">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"wow窝窝炮社区",
+  "url":"https://www.wowwowpao.example.com/",
+  "description":"wow窝窝炮社区是面向同城游戏爱好者的交流平台，提供窝窝炮活动资讯、玩法攻略与玩家交流机会。",
+  "email":"hello@wowwowpao.example.com",
+  "foundingDate":"2023",
+  "areaServed":"中国",
+  "knowsAbout":["窝窝炮玩法","同城玩家活动","新手入门攻略","组队协作"]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 攻略标签筛选 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('#guideGrid .card');
+  var empty = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all') || (card.getAttribute('data-tag') === f);
+        card.style.display = show ? '' : 'none';
+        if(show){ visible++; }
+      });
+      empty.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = on ? base : base + 1;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('is-on', !on);
+      if(numEl){ numEl.textContent = next; }
+      toast(on ? '已取消点赞' : '感谢你的认可，已记录');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('is-on', !on);
+      btn.textContent = on ? '🔖 收藏' : '✅ 已收藏';
+      toast(on ? '已从收藏中移除' : '已加入你的收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      copyText(text).then(function(){
+        var old = btn.textContent;
+        btn.textContent = '✅ 已复制';
+        btn.classList.add('is-on');
+        toast('链接已复制到剪贴板');
+        setTimeout(function(){
+          btn.textContent = old;
+          btn.classList.remove('is-on');
+        }, 1800);
+      }).catch(function(){
+        toast('复制失败，请手动选中地址栏复制');
+      });
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.mini.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:'wow窝窝炮社区', text:'在窝窝炮社区遇见同城玩家', url:location.href})
+          .catch(function(){ /* 用户取消 */ });
+      }else{
+        copyText(location.href).then(function(){
+          toast('当前浏览器不支持直接分享，链接已复制');
+        }).catch(function(){
+          toast('可以长按地址栏复制链接分享给朋友');
+        });
+      }
+    });
+  });
+
+  /* 加入与反馈弹窗 */
+  var joinModal = document.getElementById('joinModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ m.classList.add('open'); document.body.style.overflow = 'hidden'; }
+  function closeModal(m){ m.classList.remove('open'); document.body.style.overflow = ''; }
+
+  document.getElementById('openJoin').addEventListener('click', function(){ openModal(joinModal); });
+  document.getElementById('closeJoin').addEventListener('click', function(){ closeModal(joinModal); });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    closeModal(joinModal);
+    openModal(reportModal);
+  });
+  document.getElementById('closeReport').addEventListener('click', function(){ closeModal(reportModal); });
+  document.getElementById('reportOk').addEventListener('click', function(){
+    closeModal(reportModal);
+    toast('反馈已提交，感谢你的帮助');
+  });
+  [joinModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ closeModal(m); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      closeModal(joinModal);
+      closeModal(reportModal);
+    }
+  });
+
+  /* 站内搜索前端过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchHint = document.getElementById('searchHint');
+  var searchMap = [
+    {keys:['新手','入门','第一次'], text:'推荐阅读：第一次参加窝窝炮活动要准备什么（玩法攻略区）'},
+    {keys:['组队','队友','协作'], text:'推荐阅读：组队时如何快速建立默契（玩法攻略区）'},
+    {keys:['活动','报名','时间'], text:'近期活动：周末新手体验局 12 月 6 日报名中（近期活动区）'},
+    {keys:['礼仪','安全','守则'], text:'推荐阅读：社区活动的行为约定（玩法攻略区）'},
+    {keys:['技巧','进阶','判断'], text:'推荐阅读：三个容易被忽略的判断细节（玩法攻略区）'},
+    {keys:['故事','玩家','人物'], text:'推荐阅读：从旁观者到引导成员（玩家故事区）'}
+  ];
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      searchHint.textContent = '';
+      return;
+    }
+    var hits = searchMap.filter(function(item){
+      return item.keys.some(function(k){ return k.toLowerCase().indexOf(q) !== -1 || q.indexOf(k.toLowerCase()) !== -1; });
+    });
+    if(hits.length){
+      searchHint.textContent = hits.map(function(h){ return h.text; }).join('；');
+    }else{
+      searchHint.textContent = '没有找到完全匹配的内容，试试"新手""组队""活动"等关键词。';
+    }
+  });
+
+  /* 搜索快捷键 / */
+  document.addEventListener('keydown', function(e){
+    if(e.key === '/' && document.activeElement !== searchInput &&
+       document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA'){
+      e.preventDefault();
+      searchInput.focus();
+      searchInput.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+  });
+})();
+</script>
+</body>
+</html>
