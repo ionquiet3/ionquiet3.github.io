@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>触手森林里的王子殿下_鬼手书生漫画_异界奇幻连载</title>
+<meta name="description" content="触手森林里的王子殿下鬼手书生漫画官方网站，更新连载进度、角色设定、分镜解析与读者评论区，带你走进幽蓝密林中的王子冒险故事。">
+<meta name="keywords" content="触手森林里的王子殿下,鬼手书生漫画,奇幻漫画,连载漫画">
+<meta name="author" content="鬼手书生漫画">
+<link rel="canonical" href="https://example.com/shouchu-senlin-wangzi">
+<meta property="og:title" content="触手森林里的王子殿下_鬼手书生漫画">
+<meta property="og:description" content="触手森林里的王子殿下鬼手书生漫画，讲述王子在幽蓝密林中的生死冒险与成长。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "触手森林里的王子殿下 鬼手书生漫画",
+  "url": "https://example.com/shouchu-senlin-wangzi",
+  "description": "触手森林里的王子殿下鬼手书生漫画官方网站，提供连载进度、角色设定与分镜解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "鬼手书生漫画工作室",
+    "logo": "https://example.com/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4f6b;
+  --brand-2:#2f7d8c;
+  --brand-3:#3fa7a0;
+  --accent:#e0a14a;
+  --ink:#132330;
+  --ink-2:#3a4c5a;
+  --muted:#6d8291;
+  --paper:#f2f7f8;
+  --card:#ffffff;
+  --line:#d6e2e6;
+  --shadow:0 8px 28px rgba(19,35,48,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-3);color:#fff}
+.wrap{width:min(100%,var(--maxw));margin:0 auto;padding:0 1.25rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(242,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  max-width:62vw;line-height:1.35;
+}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--brand);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;flex-wrap:wrap;gap:.25rem 0.9rem;align-items:center;font-size:.94rem}
+.nav a{padding:.35rem .1rem;font-weight:600;color:var(--ink-2);border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand-3)}
+.nav a[aria-current="true"]{color:var(--brand);border-bottom-color:var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#12384f 0%,#1f4f6b 45%,#2b7d7a 100%);
+  color:#eaf6f6;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(224,161,74,.28),transparent 55%),
+             radial-gradient(circle at 12% 88%,rgba(63,167,160,.35),transparent 58%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;gap:2rem;
+  grid-template-columns:1.15fr .85fr;align-items:center;
+  padding:3.5rem 0 4rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.3;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#f0c884;border:1px solid rgba(240,200,132,.5);border-radius:999px;
+  padding:.22rem .85rem;margin-bottom:.6rem;
+}
+.hero p{color:#cfe5e6;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#1c1206;box-shadow:0 8px 22px rgba(224,161,74,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#eeb85e}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf6f6;border-color:rgba(234,246,246,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(234,246,246,.28);
+  box-shadow:0 22px 50px rgba(0,0,0,.35);transform:rotate(-1.4deg);
+  transition:transform .4s ease;
+}
+.hero-figure:hover{transform:rotate(0deg) scale(1.02)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  border-top:1px solid rgba(234,246,246,.2);padding-top:1.4rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:#a9cbcc;letter-spacing:.05em}
+
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.7vw,1.9rem);margin:.2rem 0 .5rem;color:var(--brand)}
+.sec-head .eyebrow{font-size:.78rem;letter-spacing:.2em;color:var(--brand-2);font-weight:700;text-transform:uppercase}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#e8f1f2}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d6d8}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dbe9ea}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.25rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;color:var(--ink)}
+.card-body p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tag{
+  font-size:.74rem;background:#e6f1f2;color:var(--brand);
+  border-radius:999px;padding:.14rem .62rem;font-weight:700;letter-spacing:.03em;
+}
+
+/* chapter list + filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{position:relative;margin-left:auto;min-width:min(100%,15rem);flex:1 1 15rem}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;
+  padding:.52rem 1rem .52rem 2.2rem;font-size:.9rem;background:var(--card);color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.82rem;opacity:.6;
+}
+.chapter-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.chapter{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:12px;padding:1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:.22s;
+}
+.chapter:hover{box-shadow:var(--shadow);border-left-color:var(--accent);transform:translateX(3px)}
+.chapter .num{
+  flex:0 0 46px;height:46px;border-radius:12px;background:#eaf3f4;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.chapter h3{font-size:1rem;margin:0 0 .25rem}
+.chapter p{margin:0;font-size:.88rem;color:var(--muted)}
+.chapter .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;margin-top:.35rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:1.6rem 0;display:none}
+
+/* reader tools */
+.tool-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;align-items:center}
+.tool-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.88rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;transition:.2s;
+}
+.tool-btn:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-2px)}
+.tool-btn.is-liked{background:#ffe9e3;border-color:#f0a48f;color:#b8462c}
+.tool-btn.is-saved{background:#e8fbef;border-color:#79c99a;color:#1c7a46}
+
+/* characters */
+.char-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.char{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  text-align:center;overflow:hidden;transition:.25s;
+}
+.char:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.char img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.char h3{margin:.85rem 0 .2rem;font-size:1rem}
+.char p{font-size:.85rem;color:var(--muted);padding:0 1rem 1.1rem;margin:0}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.85rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f0f7f7}
+.faq-q .ico{color:var(--brand-3);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+
+/* comments */
+.comment-form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-form label{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+.comment-form textarea{
+  width:100%;margin-top:.45rem;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem;font:inherit;font-size:.92rem;resize:vertical;min-height:5.4rem;
+  background:#fbfdfd;color:var(--ink);
+}
+.comment-form .row{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.7rem;flex-wrap:wrap}
+.comment-form small{color:var(--muted)}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-top:1rem}
+.comment strong{color:var(--brand)}
+.comment span{font-size:.78rem;color:var(--muted);margin-left:.5rem}
+.comment p{margin:.4rem 0 0;font-size:.92rem;color:var(--ink-2)}
+
+/* subscribe / cta */
+.cta{
+  background:linear-gradient(135deg,#1f4f6b,#2f7d8c);
+  color:#eaf6f6;border-radius:22px;padding:2.4rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#c7e2e3;max-width:44rem;margin:0 auto 1.4rem}
+.cta form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.cta input{
+  border:none;border-radius:999px;padding:.72rem 1.2rem;min-width:min(100%,17rem);
+  font:inherit;font-size:.92rem;color:var(--ink);
+}
+.cta .msg{font-size:.86rem;color:#f0c884;margin-top:.9rem;min-height:1.4rem}
+
+/* footer */
+.site-footer{background:#12303f;color:#a9c3c8;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2}
+.site-footer a{color:#a9c3c8}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#7f9ba1;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-figure{max-width:520px}
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .char-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.4rem 1.25rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .2rem;border-bottom:1px solid var(--line)}
+  .cards-3,.cards-2,.chapter-list,.char-grid{grid-template-columns:1fr}
+  .char-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem}
+  .hero-stats strong{font-size:1.2rem}
+  section{padding:2.6rem 0}
+  .cta{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;flex:1 1 100%}
+}
+@media (max-width:480px){
+  .char-grid{grid-template-columns:1fr}
+  body{font-size:.96rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="鬼手书生漫画首页">
+      <span class="logo-mark" aria-hidden="true">鬼</span>
+      <span>鬼手书生漫画 · 触手森林里的王子殿下</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#story">故事缘起</a>
+      <a href="#chapters">连载章节</a>
+      <a href="#characters">角色图鉴</a>
+      <a href="#art">分镜与画风</a>
+      <a href="#faq">读者问答</a>
+      <a href="#talk">评论区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Fantasy Webcomic</span>
+        <h1>触手森林里的王子殿下漫画·鬼手书生漫画</h1>
+        <p>在终年不见天日的幽蓝密林深处，王子不得不以凡人之身对抗会呼吸的藤蔓与万千触手。鬼手书生漫画以细腻的分镜、克制的配色与扎实的悬疑节奏，讲述一段关于坠落、坚持与重新生长的奇幻长篇。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看最新连载</a>
+          <a class="btn btn-ghost" href="#story">了解故事缘起</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>已更新话数</span></div>
+          <div><strong>620万</strong><span>累计阅读</span></div>
+          <div><strong>每周四</strong><span>固定更新日</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70"
+             alt="触手森林里的王子殿下漫画封面主视觉：幽蓝森林中被藤蔓环绕的王子身影"
+             width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </div>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Story</span>
+        <h2>故事缘起：王国之外，是一片会移动的森林</h2>
+        <p>《触手森林里的王子殿下》由鬼手书生漫画工作室原创，是一部以密闭空间冒险为主轴的奇幻连载。故事从王城最后一次出征讲起，把王子殿下推到一片从未被地图记录的地带。</p>
+      </div>
+
+      <div class="grid cards-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70"
+                 alt="触手森林里的王子殿下漫画场景：清晨雾气弥漫的密林通道" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>迷雾之下，森林是活的</h3>
+            <p>森林并非天然屏障。树冠层会随着夜色下沉，藤蔓在无声中交换位置，任何踏入其中的旅人都可能在同一个黄昏绕回原点。王子带来的罗盘，在进入第三天就失去了方向。</p>
+            <div class="tag-row"><span class="tag">世界观</span><span class="tag">密闭冒险</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70"
+                 alt="触手森林里的王子殿下漫画：枯枝间透出的冷色光束" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>王子的第一次选择</h3>
+            <p>面对森林深处递出的柔软触须，王子本可以用王室佩剑斩开出路，却选择先听它发出声音。这个决定让整部作品的节奏偏离了常规的勇者叙事，也让故事从此拥有了更复杂的立场。</p>
+            <div class="tag-row"><span class="tag">角色成长</span><span class="tag">关键转折</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=700&q=70"
+                 alt="触手森林里的王子殿下漫画：夜色下盘绕的藤蔓剪影" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>森林的规则，不在书本里</h3>
+            <p>王国的古籍把这片区域标注为禁地，却只留下寥寥数行。真正的规则要靠脚步丈量：何时可以点起灯火，哪一块苔地不能踩，以及如何在触手退潮的间隙换取一杯干净的水。</p>
+            <div class="tag-row"><span class="tag">设定解析</span><span class="tag">生存法则</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Chapters</span>
+        <h2>连载章节：更新进度与故事节点</h2>
+        <p>鬼手书生漫画保持每周四更新的节奏，每一话都配有完整分镜与尾声小剧场。你可以按标签筛选，或直接输入关键词检索章节标题与情节关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节标签筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="forest">森林探索</button>
+        <button class="chip" data-filter="prince">王子殿下</button>
+        <button class="chip" data-filter="encounter">遭遇战</button>
+        <button class="chip" data-filter="secret">隐秘真相</button>
+        <div class="search-box">
+          <input id="chapterSearch" type="search" placeholder="搜索章节标题或关键词…" aria-label="搜索章节">
+        </div>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-tags="forest prince">
+          <div class="num">125</div>
+          <div>
+            <h3>第125话 · 苔藓钟楼的回声</h3>
+            <p>王子殿下在钟楼残骸里第一次听见森林的心跳，节拍与人类相差半拍，这半拍成为后续破局的关键。</p>
+            <div class="meta"><span>森林探索</span><span>阅读 6.2万</span><span>12/03</span></div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="encounter forest">
+          <div class="num">126</div>
+          <div>
+            <h3>第126话 · 退潮的触手</h3>
+            <p>触手群在月亏之夜集体退去，露出一条从未出现的石径。队伍必须在天亮前决定是否继续深入。</p>
+            <div class="meta"><span>遭遇战</span><span>阅读 5.8万</span><span>12/01</span></div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="prince secret">
+          <div class="num">127</div>
+          <div>
+            <h3>第127话 · 王冠与藤蔓的契约</h3>
+            <p>王子殿下发现母亲的旧印记出现在藤蔓断面上，家族与这片森林的渊源被重新翻了出来。</p>
+            <div class="meta"><span>隐秘真相</span><span>阅读 7.1万</span><span>11/26</span></div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="forest secret">
+          <div class="num">128</div>
+          <div>
+            <h3>第128话 · 会呼吸的地图</h3>
+            <p>一张随呼吸起伏的苔纸地图，把森林的边界改写成不断变化的活体线条，也让回程成为全新课题。</p>
+            <div class="meta"><span>森林探索</span><span>阅读 7.6万</span><span>11/24</span></div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="prince">
+          <div class="num">124</div>
+          <div>
+            <h3>第124话 · 剑鞘里的种子</h3>
+            <p>王子殿下的剑鞘里藏着一粒休眠种子，它在最不该发芽的时刻开裂，改变了一场对峙的结局。</p>
+            <div class="meta"><span>王子殿下</span><span>阅读 6.9万</span><span>11/20</span></div>
+          </div>
+        </article>
+
+        <article class="chapter" data-tags="encounter">
+          <div class="num">123</div>
+          <div>
+            <h3>第123话 · 逆流的雨</h3>
+            <p>一场从地面升上半空的雨，把队伍切成了两半，也第一次彻底揭开森林对活物的态度。</p>
+            <div class="meta"><span>遭遇战</span><span>阅读 6.4万</span><span>11/17</span></div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip">没有匹配的章节，试试更短的关键词，或切换到“全部”查看完整列表。</p>
+      </div>
+
+      <div class="tool-row">
+        <button class="tool-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这一话 <span id="likeCount">1286</span></button>
+        <button class="tool-btn" id="saveBtn" aria-pressed="false">☆ 收藏追更</button>
+        <button class="tool-btn" id="copyBtn">🔗 复制本页链接</button>
+        <button class="tool-btn" id="shareBtn">📣 分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Characters</span>
+        <h2>角色图鉴：谁在森林里说话</h2>
+        <p>《触手森林里的王子殿下》的人物关系并不复杂，但每个人的立场都随着剧情被反复校准。鬼手书生漫画用大量留白的对话与肢体的细节，让角色在幽蓝环境里依然清晰可辨。</p>
+      </div>
+
+      <div class="char-grid">
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=500&q=70"
+               alt="触手森林里的王子殿下漫画角色：沉默寡言的年轻王子殿下" loading="lazy" width="500" height="667">
+          <h3>王子殿下</h3>
+          <p>不擅长致辞，却擅长记住每一条路。他的坚持从不是勇敢的宣言，而是一次次回头确认队友还在。</p>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=500&q=70"
+               alt="触手森林里的王子殿下漫画角色：擅长辨路的向导少女" loading="lazy" width="500" height="667">
+          <h3>向导·临溪</h3>
+          <p>森林边缘村落长大的少女，能凭苔藓的湿度判断方向。她习惯先走一步，再把危险藏进玩笑里。</p>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=500&q=70"
+               alt="触手森林里的王子殿下漫画角色：持灯的老学者" loading="lazy" width="500" height="667">
+          <h3>老学者·恪</h3>
+          <p>唯一读过禁地残卷的人，随身带着三盏不会同时点亮的灯。他相信森林在记录人类，而不是反过来。</p>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=500&q=70"
+               alt="触手森林里的王子殿下漫画角色：森林中会说话的触手群" loading="lazy" width="500" height="667">
+          <h3>触手群</h3>
+          <p>它们不完全是怪物。柔软、缓慢、成群行动，发出近似低语的声音，把整片森林变成一个有意见的邻居。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ART -->
+  <section id="art" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Art &amp; Direction</span>
+        <h2>分镜与画风：为什么触手森林看起来会呼吸</h2>
+        <p>鬼手书生漫画在这部作品里放弃了高饱和的幻想配色，转而用蓝绿、雾灰与一点琥珀色，建立出一整套可读性优先的视觉语言。</p>
+      </div>
+
+      <div class="grid cards-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70"
+                 alt="触手森林里的王子殿下漫画分镜风格：逆光构图的灰绿色林间场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>三条线里的空间感</h3>
+            <p>鬼手书生漫画习惯用三条主线建立景深：最前层是失焦的藤蔓剪影，中景是角色的肢体表达，远景只保留一抹冷光。即使在小屏手机上，读者也能迅速判断人物与危险的距离，不必反复回看上一格。</p>
+            <div class="tag-row"><span class="tag">分镜</span><span class="tag">景深</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70"
+                 alt="触手森林里的王子殿下漫画配色研究：琥珀色光源与冷色树木形成对比" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>琥珀色只给重要的事</h3>
+            <p>整页出现的暖色被严格控制，只用来标记对话的转折、危险的前一秒以及角色真正在乎的物件。这样的分配让读者在翻阅时自然放慢速度，也让《触手森林里的王子殿下》在同类奇幻漫画里显得格外克制。</p>
+            <div class="tag-row"><span class="tag">配色</span><span class="tag">节奏控制</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70"
+                 alt="触手森林里的王子殿下漫画：飘动的藤条带来的动态线条" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>让静物动起来的排线</h3>
+            <p>藤蔓、雨、苔地的呼吸感，都来自对排线疏密的精细安排。鬼手书生漫画在关键页面会加入极细的动态线，让读者在静止画面中感受到持续移动的威胁，这是这部连载最容易被记住的手艺。</p>
+            <div class="tag-row"><span class="tag">动态线</span><span class="tag">技法</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70"
+                 alt="触手森林里的王子殿下漫画：结尾页的留白与微小光源" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>每话结尾都留一口气</h3>
+            <p>结尾页几乎不写台词，只用大面积的暗部和一颗极小的光源收束。鬼手书生漫画认为读者的情绪需要一个缓冲区，于是把悬念放在画面之外，而不是台词之中，这成为作品稳定的更新节奏感。</p>
+            <div class="tag-row"><span class="tag">结尾设计</span><span class="tag">阅读体验</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>读者问答：关于连载与阅读</h2>
+        <p>这里是《触手森林里的王子殿下》读者最常被问到的问题，内容将随连载推进同步更新。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鬼手书生漫画多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规更新为每周四，单次更新一话正文加一段尾声小剧场。遇到跨页面的大型战斗分镜，会提前在页面上标注调整说明，避免读者空等。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次看《触手森林里的王子殿下》要从哪一话开始？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议从第1话顺序阅读。前期用大约十话完成世界观铺设，第11话之后节奏明显加快。如果时间有限，也可以先读第120话往后的“苔藓钟楼”篇章，再回头补前面的设定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">触手森林里的王子殿下是完整故事还是单元剧？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主线连续，每三到四话构成一个完整的小事件。单元之间靠角色的关系与环境规则暗线关联，所以既能在任意一话进入，也能在补读之后获得完整的理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的章节阅读量是怎么统计的？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>阅读量按每周自然阅读人数累计，剔除重复刷新。显示在章节列表里的数字为该话上线至今的总和，用于帮助新读者判断热度，并不影响推荐顺序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿同人或参与角色设定讨论吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。鬼手书生漫画长期开放读者讨论区，投稿作品会在每季度的专题中展示。涉及角色设定的建议会先在评论区讨论，再由作者团队判断是否纳入后续剧情。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="talk" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Talk</span>
+        <h2>评论区：读者对最新话的看法</h2>
+        <p>把你的猜测与感受写下来。评论提交后会立即显示在下方，内容仅保存于当前页面。</p>
+      </div>
+
+      <form class="comment-form" id="commentForm">
+        <label for="commentInput">写下你的评论</label>
+        <textarea id="commentInput" placeholder="例如：第128话那张会呼吸的地图太惊艳了，苔纸的纹理在翻页时几乎能听见声音……" required></textarea>
+        <div class="row">
+          <small>提示：友善讨论，避免剧透未更新章节。</small>
+          <button class="btn btn-primary" type="submit">发布评论</button>
+        </div>
+      </form>
+
+      <div id="commentList">
+        <div class="comment">
+          <strong>林间听雨</strong><span>12/03</span>
+          <p>第125话苔藓钟楼那半拍的心跳，看得我后背发凉又停不下来。鬼手书生漫画在声音的视觉化上确实有一套。</p>
+        </div>
+        <div class="comment">
+          <strong>北境读客</strong><span>12/02</span>
+          <p>王子殿下的性格处理得很好，不喊口号，只做决定。触手森林里的王子殿下能一路写到128话还不散，靠的就是这种克制。</p>
+        </div>
+        <div class="comment">
+          <strong>青苔纸鸢</strong><span>11/30</span>
+          <p>我最喜欢会呼吸的地图这一话，翻回去看前面几话，才发现边缘的线条早就暗藏提示。这种伏笔密度很舒服。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>开启《触手森林里的王子殿下》完整旅程</h2>
+        <p>留下邮箱，我们会在每周四更新时提醒你。内容涵盖新话上线、角色图鉴补充以及鬼手书生漫画的幕后分镜说明。</p>
+        <form id="subscribeForm">
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新提醒</button>
+        </form>
+        <div class="msg" id="subMsg" role="status"></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>鬼手书生漫画</h3>
+        <p>原创奇幻连载品牌，《触手森林里的王子殿下》为其长篇代表作。坚持每周固定更新，用克制的画面讲述绵长的冒险。</p>
+      </div>
+      <div>
+        <h3>本页导航</h3>
+        <ul>
+          <li><a href="#story">故事缘起</a></li>
+          <li><a href="#chapters">连载章节</a></li>
+          <li><a href="#characters">角色图鉴</a></li>
+          <li><a href="#art">分镜与画风</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门话题</h3>
+        <ul>
+          <li><a href="#chapters">触手森林里的王子殿下最新话</a></li>
+          <li><a href="#characters">王子殿下角色设定</a></li>
+          <li><a href="#art">鬼手书生漫画分镜解析</a></li>
+          <li><a href="#faq">连载更新规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>读者反馈：talk@guishou.example</li>
+          <li>内容授权：license@guishou.example</li>
+          <li>更新时间：每周四 10:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鬼手书生漫画 · 触手森林里的王子殿下 版权所有</span>
+      <span>页面最后更新：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* 章节筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var chapters = document.querySelectorAll('#chapterList .chapter');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('chapterSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(ch){
+      var tags = (ch.dataset.tags || '');
+      var text = ch.textContent.toLowerCase();
+      var okTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var okSearch = q === '' || text.indexOf(q) > -1;
+      var show = okTag && okSearch;
+      ch.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('is-liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? '1287' : '1286';
+    likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢这一话 ';
+    showToast(liked ? '感谢喜欢这一话' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('is-saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏追更' : '☆ 收藏追更';
+    showToast(saved ? '已加入追更列表' : '已取消追更');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，可粘贴至社交平台');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论发布 */
+  var form = document.getElementById('commentForm');
+  var input = document.getElementById('commentInput');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = input.value.trim();
+    if(!val){ return; }
+    var now = new Date();
+    var dateStr = (now.getMonth()+1) + '/' + now.getDate() + ' ' +
+                  String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0');
+    var div = document.createElement('div');
+    div.className = 'comment';
+    var strong = document.createElement('strong');
+    strong.textContent = '热心读者';
+    var span = document.createElement('span');
+    span.textContent = dateStr;
+    var p = document.createElement('p');
+    p.textContent = val;
+    div.appendChild(strong); div.appendChild(span); div.appendChild(p);
+    list.insertBefore(div, list.firstChild);
+    input.value = '';
+    showToast('评论已发布');
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subscribeForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') < 1){ subMsg.textContent = '请输入有效的邮箱地址。'; return; }
+    subMsg.textContent = '订阅成功，每周四更新时我们会提醒你。';
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = nav.querySelectorAll('a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){ l.removeAttribute('aria-current'); });
+          var link = nav.querySelector('a[href="#' + en.target.id + '"]');
+          if(link){ link.setAttribute('aria-current','true'); }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
